@@ -1,31 +1,31 @@
 {
   "schemaVersion": 2,
   "installer": {
-    "version": "1.6.0",
+    "version": "1.6.1",
     "assets": {
       "shotlab-setup.zip": {
-        "url": "https://github.com/shotlab/shotlab-cli/releases/download/installer-v1.6.0/shotlab-setup.zip",
-        "sha256": "8b9d482195d01337faaa7c85a71ec2c631c3a39a8252b43645b4ded582746186"
+        "url": "https://github.com/shotlab/shotlab-cli/releases/download/installer-v1.6.1/shotlab-setup.zip",
+        "sha256": "f475201ad2f69f4ef255f023aa453636188c2f95bb471f68ac1de1bd4c599137"
       },
       "installer.mjs": {
-        "url": "https://github.com/shotlab/shotlab-cli/releases/download/installer-v1.6.0/installer.mjs",
-        "sha256": "0c8b2e11550314e6e1f0e52cf5a6c6db5367d1e9ab1df1a34fee8a6d8ef814ea"
+        "url": "https://github.com/shotlab/shotlab-cli/releases/download/installer-v1.6.1/installer.mjs",
+        "sha256": "42d8812eb40d635e035a74294ad2e0c2e0f9eda6d9bd8f029fe1c012782a807d"
       },
       "install.sh": {
-        "url": "https://github.com/shotlab/shotlab-cli/releases/download/installer-v1.6.0/install.sh",
-        "sha256": "7c4b61a55d9cbb98b8750ba877200a70e7946add646447bcf4e16f237f85caa7"
+        "url": "https://github.com/shotlab/shotlab-cli/releases/download/installer-v1.6.1/install.sh",
+        "sha256": "51fd421920706839b6e944fd402cdc1941b54232d570a3d8435ab82306ee663c"
       },
       "install.ps1": {
-        "url": "https://github.com/shotlab/shotlab-cli/releases/download/installer-v1.6.0/install.ps1",
-        "sha256": "dc8244dd538eda43c4ef9a79083928a0660d58901716df2e0eb89351e140e950"
+        "url": "https://github.com/shotlab/shotlab-cli/releases/download/installer-v1.6.1/install.ps1",
+        "sha256": "baaeecdc4131d496f3f8c5103b1f793b0a851d63a8b642cc6e69941f317e5024"
       }
     }
   },
   "channels": {
     "stable": {
-      "version": "v1.0.12",
-      "minimumInstallerVersion": "1.6.0",
-      "checksumsSha256": "5276a4271f1c21ad27c06a5d652b2a4a95f458d5d26d7db8ebbbc27668e3d29b"
+      "version": "v1.0.18",
+      "minimumInstallerVersion": "1.6.1",
+      "checksumsSha256": "09e8b7585f4730dc0f8461d04824a66faa0ea2a4cd09ceb94867a49ee5509476"
     }
   },
   "releases": {
@@ -122,6 +122,38 @@
         "checksums.txt": {
           "url": "https://github.com/shotlab/shotlab-cli/releases/download/v1.0.12/checksums.txt",
           "sha256": "5276a4271f1c21ad27c06a5d652b2a4a95f458d5d26d7db8ebbbc27668e3d29b"
+        }
+      }
+    },
+    "v1.0.18": {
+      "assets": {
+        "shotlab_1.0.18_prod_darwin_amd64.tar.gz": {
+          "url": "https://github.com/shotlab/shotlab-cli/releases/download/v1.0.18/shotlab_1.0.18_prod_darwin_amd64.tar.gz",
+          "sha256": "971beaeb5671ca1afd2d503f10d1f677450212c4ba78b241f08fca0528856473"
+        },
+        "shotlab_1.0.18_prod_darwin_arm64.tar.gz": {
+          "url": "https://github.com/shotlab/shotlab-cli/releases/download/v1.0.18/shotlab_1.0.18_prod_darwin_arm64.tar.gz",
+          "sha256": "df3572f2ebd479566d8d56cad868cb27cfd7cd85b0f10f2b8c0aa04bf2fb3edf"
+        },
+        "shotlab_1.0.18_prod_linux_amd64.tar.gz": {
+          "url": "https://github.com/shotlab/shotlab-cli/releases/download/v1.0.18/shotlab_1.0.18_prod_linux_amd64.tar.gz",
+          "sha256": "e460ce26b3fcd55e1861f5a4a1a0b8e655c0c997d24b7fabd0c302c06764c736"
+        },
+        "shotlab_1.0.18_prod_linux_arm64.tar.gz": {
+          "url": "https://github.com/shotlab/shotlab-cli/releases/download/v1.0.18/shotlab_1.0.18_prod_linux_arm64.tar.gz",
+          "sha256": "4d6a8d8640a0efb407d6a96995b00d0d0c212cb0e559a2f1409b0d65d71650f0"
+        },
+        "shotlab_1.0.18_prod_windows_amd64.zip": {
+          "url": "https://github.com/shotlab/shotlab-cli/releases/download/v1.0.18/shotlab_1.0.18_prod_windows_amd64.zip",
+          "sha256": "0104b794c8a7949f68dbb1e7d0d6d4efb2decd7503f5664624b97755130228c7"
+        },
+        "shotlab_skill_1.0.18.zip": {
+          "url": "https://github.com/shotlab/shotlab-cli/releases/download/v1.0.18/shotlab_skill_1.0.18.zip",
+          "sha256": "efc9b2bc8fee391f3bc528048f2be0ecc707f130bacb8097213eef0913fd7e38"
+        },
+        "checksums.txt": {
+          "url": "https://github.com/shotlab/shotlab-cli/releases/download/v1.0.18/checksums.txt",
+          "sha256": "09e8b7585f4730dc0f8461d04824a66faa0ea2a4cd09ceb94867a49ee5509476"
         }
       }
     }
