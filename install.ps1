@@ -8,9 +8,9 @@ param(
 )
 $ErrorActionPreference = 'Stop'
 Set-StrictMode -Version Latest
-$Base = 'https://github.com/shotlab/shotlab-cli/releases/download/installer-v1.6.1'
+$Base = 'https://github.com/shotlab/shotlab-cli/releases/download/installer-v1.6.2'
 $DistributionAudience = 'public'
-$CoreSha = '42d8812eb40d635e035a74294ad2e0c2e0f9eda6d9bd8f029fe1c012782a807d'
+$CoreSha = 'd0cb9b0e2ae55fd78748f0656eaafc8aefc9e7ebb94557b956769d14d0f5293e'
 $NodeVersion = '24.22.0'
 $NodeSha = 'f9683a19877e12a9b167305c8db71040d812876359de21f0d2e97c3f321f80c3'
 $Root = Join-Path $env:LOCALAPPDATA 'Shotlab\installer'

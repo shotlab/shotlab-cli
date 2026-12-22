@@ -1,7 +1,7 @@
-# Shotlab 安装引导（installer 1.6.1）
+# Shotlab 安装引导（installer 1.6.2）
 
 本包负责安装 Shotlab CLI 和同版本完整 Skill。目前支持 Codex、Claude Code。
-安装器不会登录，不会提交生成任务，不会安装 LibTV。
+安装器不会登录，不会提交生成任务。
 
 ## 长期有效的入口与引导包发现
 
